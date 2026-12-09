@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "posttrain-agent-kit: Cost-Aware Post-Training Scheduling and a Validated Aerospace Simulation Toolkit"
+type: software
+authors:
+  - family-names: Seals
+    given-names: Laila Star
+  - family-names: Seals
+    given-names: Lawrence James
+  - family-names: Seals
+    given-names: Lewis James
+    name-suffix: Jr.
+version: 0.1.0
+date-released: 2026-12-08
+license: MIT
+repository-code: "https://github.com/ljrseals-dev/posttrain-agent-kit"
+keywords: [post-training, DPO, KTO, IPO, Thompson sampling, scheduling, aerospace, sounding rocket, Monte Carlo]

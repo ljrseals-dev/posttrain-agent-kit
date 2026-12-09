@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "posttrain-agent-kit"
+version = "0.1.0"
+description = "Cost-aware, fault-tolerant LLM post-training scheduler and a validated aerospace simulation toolkit"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Laila Star Seals" },
+  { name = "Lawrence James Seals" },
+  { name = "Lewis James Seals Jr." },
+]
+dependencies = ["numpy>=1.24"]
+
+[project.optional-dependencies]
+plots = ["matplotlib>=3.7"]
+test = ["pytest>=7"]
+trl = ["torch>=2.3", "transformers>=4.46", "trl>=0.19", "peft>=0.13", "datasets>=3.0", "accelerate>=1.0"]
+
+[tool.setuptools]
+py-modules = ["posttrain_agent", "learned_selector", "trl_adapter", "dpo_numpy", "transformer_dpo", "kto",
+              "aerospace_kit", "aerospace_full", "flight_sim", "analogy_priors"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

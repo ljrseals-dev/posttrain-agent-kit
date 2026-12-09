@@ -1,0 +1,24 @@
+name: tests
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -r requirements.txt
+      - run: pytest -q
+      - run: python aerospace_kit.py
+      - run: python aerospace_full.py
+      - run: python run_example.py
+      - run: python flight_sim.py
+      - run: python dpo_numpy.py
+      - run: python transformer_dpo.py
+      - run: python kto.py
+      - run: python learned_selector.py

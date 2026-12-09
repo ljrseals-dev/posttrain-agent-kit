@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+
+# outputs written by the example scripts (published copies live in docs/images/)
+/*.png
+runs/
+*.egg-info/
+build/
+dist/
